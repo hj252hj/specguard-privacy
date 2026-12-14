@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Privacy Policy — SpecGuard ECN</h1>
-<p class="updated">Last updated: December 9, 2026</p>
+<p class="updated">Last updated: December 14, 2026</p>
 
 <p>SpecGuard ECN is an Atlassian Forge app for Jira that helps engineering teams assess the impact and compliance risk of engineering change requests (ECNs). This policy explains what data the app handles.</p>
 
@@ -25,13 +25,13 @@
 <p>To perform its function, the app reads engineering change information that you enter into Jira issues (such as component identifiers, change descriptions, and compliance attributes) and computes impact and compliance assessments from it. This processing happens entirely inside Atlassian's Forge platform.</p>
 
 <h2>Where data is stored</h2>
-<p>All app data is stored in Atlassian Forge Key-Value Storage (KVS) within your own Atlassian site. Data never leaves the Atlassian platform, is not copied to external systems, and remains subject to Atlassian's security controls and your site's data residency settings.</p>
+<p>ECN records are stored on the Jira issue itself as an issue property, mirrored to Atlassian Forge Key-Value Storage (KVS), all within your own Atlassian site. Data never leaves the Atlassian platform, is not copied to external systems, and remains subject to Atlassian's security controls and your site's data residency settings.</p>
 
 <h2>Data sharing</h2>
 <p>We do not sell, rent, or share any data with third parties. The app makes no external network calls to developer-operated services.</p>
 
 <h2>Data retention and deletion</h2>
-<p>App data stored in Forge KVS is retained while the app is installed on your site. Uninstalling the app removes its access to that data; stored app data is deleted in accordance with Atlassian Forge platform behavior. You may also contact us to request deletion of any app data associated with your site.</p>
+<p>The Forge KVS mirror is retained while the app is installed on your site; uninstalling the app removes its access to that data, and stored app data is deleted in accordance with Atlassian Forge platform behavior. The issue-property record remains attached to its Jira issue until a site administrator deletes the issue or the property. You may also contact us to request deletion of any app data associated with your site.</p>
 
 <h2>Security</h2>
 <p>SpecGuard ECN runs on Atlassian Forge, which provides sandboxed execution, scoped permissions declared in the app manifest, and encryption in transit and at rest managed by Atlassian.</p>
